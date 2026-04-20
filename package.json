@@ -1,0 +1,22 @@
+{
+  "name": "stagehand-demo",
+  "version": "1.0.0",
+  "description": "Stagehand browser automation demo with playwright stealth",
+  "type": "module",
+  "scripts": {
+    "demo": "tsx src/demo.ts",
+    "demo:headless": "cross-env HEADLESS=true tsx src/demo.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@browserbasehq/stagehand": "^3.2.1",
+    "dotenv": "^16.4.5",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "cross-env": "^7.0.3",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.0"
+  }
+}
